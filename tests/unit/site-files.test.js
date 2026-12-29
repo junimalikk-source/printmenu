@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { PRICES } from '../../functions/lib/pricing.js';
 
 const cuisines = readdirSync('_data/cuisines').filter(f => f.endsWith('.json'))
@@ -52,5 +53,15 @@ describe('generated site files (run `npm run build` if these fail)', () => {
       const visible = readFileSync(f, 'utf8').replace(/<!--[\s\S]*?-->/g, '').replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/g, '');
       expect(visible.match(/[\u2014\u2013]/g), f).toBeNull();
     }
+  });
+
+  it('committed pages match a fresh build', () => {
+    const files = ['index.html', 'cuisine.html', '404.html', 'privacy.html', 'terms.html', 'order-success.html',
+      'sitemap.xml', 'llms.txt', '_partials/cuisine-list.html', ...cuisines.map(c => `cuisine/${c.slug}.html`)];
+    const snapshot = () => files.map(f => readFileSync(f, 'utf8'));
+    const before = snapshot();
+    execSync('node scripts/build-cuisines.js && node scripts/build-head.js && node scripts/build-site-files.js', { stdio: 'pipe' });
+    const after = snapshot();
+    files.forEach((f, i) => expect(after[i] === before[i], `${f} was out of date; it has now been rebuilt, commit it`).toBe(true));
   });
 });

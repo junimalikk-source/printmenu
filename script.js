@@ -62,7 +62,7 @@ function initLightbox() {
     img.alt = caption || 'Menu image';
     cap.textContent = caption || '';
     lb.hidden = false;
-    lb.focus();
+    closeBtn.focus();
     document.body.style.overflow = 'hidden';
   };
 
@@ -82,7 +82,11 @@ function initLightbox() {
   closeBtn.addEventListener('click', close);
   lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
   document.addEventListener('keydown', (e) => {
-    if (!lb.hidden && e.key === 'Escape') close();
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close();
+    // The close button is the only control in the dialog, so Tab stays on it
+    // instead of moving to the page behind.
+    if (e.key === 'Tab') { e.preventDefault(); closeBtn.focus(); }
   });
 }
 

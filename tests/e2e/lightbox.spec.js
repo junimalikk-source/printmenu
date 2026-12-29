@@ -31,3 +31,12 @@ test.describe('lightbox', () => {
     await expect(page.locator('#lightbox')).toBeHidden();
   });
 });
+
+test('Tab keeps keyboard focus inside the open lightbox', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('#gallery .gallery-item').first().click();
+  await expect(page.locator('#lightbox')).toBeVisible();
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Tab');
+  await expect(page.locator('#lightbox .lightbox-close')).toBeFocused();
+});

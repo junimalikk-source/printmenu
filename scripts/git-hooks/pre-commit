@@ -1,5 +1,5 @@
 #!/bin/sh
-# Inlines the shared head partial into all HTML files, re-stages any that changed,
+# Rebuilds the cuisine pages, shared blocks, sitemap.xml and llms.txt, re-stages any HTML that changed,
 # then validates required head tags. Blocks commit on validation failure.
 
 set -e
@@ -7,8 +7,9 @@ set -e
 repo_root=$(git rev-parse --show-toplevel)
 cd "$repo_root"
 
+node scripts/build-cuisines.js
 node scripts/build-head.js
-node scripts/build-chinese-gallery.js
+node scripts/build-site-files.js
 
 # Re-stage any HTML files the build touched (only those already staged).
 changed=$(git diff --name-only -- '*.html')
