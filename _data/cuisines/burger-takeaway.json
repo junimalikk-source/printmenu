@@ -1,0 +1,159 @@
+{
+  "slug": "burger-takeaway",
+  "name": "Burger takeaway",
+  "hub": {
+    "order": 7,
+    "label": "Burger takeaway menus",
+    "blurb": "Smash burgers, gourmet, classic, halal, vegan. Burger menus benefit from bold photography and clear add-on sections (cheese, bacon, sauces). A4 double-sided handles the burger range plus loaded fries, sides, shakes and combos."
+  },
+  "title": "Burger Takeaway Menu Printing UK from £200 | PrintMenu",
+  "description": "Burger takeaway menu printing from £425 for 10,000 A4 menus. Free design with bold photos and clear add-ons, plus free UK delivery. Printed in Bradford.",
+  "ogTitle": "Burger Takeaway Menu Printing UK | PrintMenu",
+  "ogDescription": "10,000 A4 burger menus for £425, with free design and free UK delivery.",
+  "breadcrumb": "Burger takeaway menus",
+  "h1": "Burger takeaway menu printing",
+  "offer": "10,000 A4 burger takeaway menus for <strong>£425</strong>, with free design, bold photography, clear add-ons and free UK delivery.",
+  "whatsappText": "Hi, I'd like a quote for burger takeaway menu printing.",
+  "heroImage": {
+    "src": "/assets/menus/menu-burger.webp",
+    "alt": "Full colour A4 burger takeaway menu we printed",
+    "w": 1200,
+    "h": 1101
+  },
+  "usps": [
+    { "value": "3 to 5 days", "note": "Working days, once you approve the artwork" },
+    { "value": "Free design", "note": "Big photos, tidy add-ons and combo pricing" },
+    { "value": "Free UK delivery", "note": "Every postcode, no minimum" },
+    { "value": "130gsm gloss", "note": "Full colour on both sides" }
+  ],
+  "about": {
+    "h2": "What is burger takeaway menu printing?",
+    "paras": [
+      "Burger takeaway menu printing is the design and printing of menus for burger shops, from classic takeaways to smash burger and gourmet kitchens. A burger menu sells on two things a printer can control: how good the food looks on paper and how easily a customer can see what goes inside each build.",
+      "We print 10,000 or more by offset litho in full colour on 130gsm gloss, which suits photography. A4 double sided gives the burgers one side and fries, sides, shakes and combos the other. Use pictures from our stock library free, or send your own if you want your actual burgers shown."
+    ]
+  },
+  "design": {
+    "h2": "Burger takeaway menu design done right",
+    "intro": "Burgers can look alike in a list, so the layout has to show what sets each one apart.",
+    "items": [
+      {
+        "h3": "Fewer photos, printed bigger",
+        "p": "Two or three large, sharp pictures do more than a dozen thumbnails. Pick your signature burger and a loaded fries dish. Photos taken in good daylight, sent at full size from your phone, print far better than screenshots from social media."
+      },
+      {
+        "h3": "Short build lines under each name",
+        "p": "Under each burger, list the patty, cheese, salad and sauce in one line, in the same order every time. Customers can then compare a classic with a house special at a glance, and your counter gets fewer questions about pickles."
+      },
+      {
+        "h3": "Add-ons in one visible panel",
+        "p": "Extra patty, cheese, bacon or turkey rashers, hash brown, jalapeños and sauces belong in a priced box beside the burgers. Buried at the bottom of the back page they get missed; next to the choice they are easy to add."
+      }
+    ]
+  },
+  "anatomy": {
+    "h2": "The six sections every burger takeaway menu needs",
+    "intro": "The reading order runs from the star burgers to the extras and the phone number.",
+    "items": [
+      {
+        "h3": "Signature and smash burgers",
+        "p": "Your house burger, single, double and triple smash, and any limited special. Give this block the best position and one strong photograph. Name the sauce and the type of cheese, and clearly show the price of each patty count in a neat row."
+      },
+      {
+        "h3": "Classic beef burgers",
+        "p": "Hamburger, cheeseburger, bacon cheeseburger, quarter pounder and half pounder. Plain names and a simple two column price (burger only, or meal) work well here. This is where families and many regulars will look, so keep it very easy to scan."
+      },
+      {
+        "h3": "Chicken, vegan and other burgers",
+        "p": "Fried chicken fillet, grilled peri peri, fish fillet, halloumi and plant based patties. Mark vegetarian and vegan items with symbols, and only call a burger vegan if the bun, sauce and cheese are vegan too, not only the patty."
+      },
+      {
+        "h3": "Loaded fries and sides",
+        "p": "Skin-on fries, sweet potato fries, cheesy bacon fries, onion rings, mozzarella sticks, wings and tenders. Loaded fries deserve their own subheading with toppings listed. Show regular and large where you offer both, lined up in price columns."
+      },
+      {
+        "h3": "Shakes, desserts and drinks",
+        "p": "Milkshakes by flavour, thick shakes, waffles, cookie dough, brownies, cans and bottles. A short panel with one photo of a shake is plenty. List flavours in a compact run of text with a single price, which saves a lot of room."
+      },
+      {
+        "h3": "Combos, allergens and ordering",
+        "p": "Meal deals for one, two or a family, followed by the allergen key, phone number, address, hours and delivery area. Spell out which fries and drink each combo includes, and what it costs to swap to loaded fries or a shake."
+      }
+    ]
+  },
+  "info": [
+    {
+      "h2": "Allergen and dietary labelling on burger menus",
+      "paras": [
+        "A burger can hold several of the 14 regulated allergens in one hand: cereals containing gluten and often sesame or egg in the bun, milk in cheese, egg and mustard in sauces, and soya in many buns and plant based patties. Celery and sulphites can appear in seasonings and relishes.",
+        "Give us your allergen list by item and we will set symbols with a key near the burgers. Note shared grills and fryers if you have them, since that affects vegan and gluten free choices. Halal status, where it applies, is best stated clearly on the front."
+      ]
+    },
+    {
+      "h2": "Burger takeaway menu printing across the UK",
+      "paras": [
+        "Burger shops now range from long standing takeaways to smash burger counters and delivery only kitchens. A printed menu gives any of them a way into homes nearby that does not depend on an app listing, with your own number and website on it.",
+        "We are based in Bradford and send menus to every UK postcode with free delivery. Order by card from the price table, or call, WhatsApp or email if you want to talk through sizes. Heavier paper and lamination can be quoted for a smarter in-shop menu."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Burger takeaway menu printing FAQs",
+    "intro": "Common questions from burger shop owners.",
+    "items": [
+      {
+        "q": "How much does it cost to print burger menus?",
+        "a": "A4 burger menus are £425 for 10,000, full colour on both sides of 130gsm gloss. A5 is £200, A4+ extended £475 and A3 £525 for the same number. Design is free with every order and there is no delivery charge anywhere in the UK."
+      },
+      {
+        "q": "What is the best size for a burger takeaway menu?",
+        "a": "A4 double sided is a good fit for a burger takeaway. It takes the burgers, loaded fries, sides, shakes and combos while leaving room for photography. A tight smash burger menu can work on A5, and a long multi-item list may need A3."
+      },
+      {
+        "q": "Can I use my own burger photos on the menu?",
+        "a": "Yes, send your own photos and we will place them, or use our stock food library free. Send the original image files, not screenshots or pictures saved from social media, because small files print soft. Zoom in first to check each one is sharp."
+      },
+      {
+        "q": "How should I show extras and toppings on a burger menu?",
+        "a": "Put them in one priced box next to the burgers, headed something plain like \"Add extras\". Group by price if several cost the same, for example all sauces together. Avoid repeating the extras under each burger, which fills space and hides the differences."
+      },
+      {
+        "q": "How often should a burger takeaway reprint its menu?",
+        "a": "Reprint when prices or your core burgers change, often every 4 to 6 months. Keep short-lived specials off the main menu, or describe them as \"ask about this month's special\", so one limited burger does not date the whole run before it is used."
+      },
+      {
+        "q": "How long does burger menu printing take?",
+        "a": "Your menus arrive 3 to 5 working days after artwork approval. Before that, design takes 1 to 2 days and proof changes 1 to 2 days, so plan on 5 to 10 working days in total. For a shop opening, start the design early."
+      },
+      {
+        "q": "Which allergens should a burger menu list?",
+        "a": "Gluten, milk, egg, sesame, soya and mustard are the ones burger menus most often need, though all 14 regulated allergens must be checked. Look at your bun, sauce and patty labels. We add symbols and a key to the design from your information."
+      },
+      {
+        "q": "Do I pay VAT on burger takeaway menu printing?",
+        "a": "No, printed burger takeaway menus are zero-rated for VAT under <a href=\"https://www.gov.uk/guidance/zero-rating-books-and-printed-matter-for-vat-notice-70110\" target=\"_blank\" rel=\"noopener\">HMRC's VAT Notice 701/10</a> on printed matter. The price you see is the price you pay, no VAT added. Always confirm with your accountant for your specific business setup."
+      }
+    ]
+  },
+  "related": {
+    "items": [
+      { "slug": "halal-takeaway", "label": "Halal takeaway menus", "text": "Mixed menus with certification shown clearly" },
+      { "slug": "pizza-takeaway", "label": "Pizza takeaway menus", "text": "Size grids and deal-led layouts" }
+    ]
+  },
+  "cta": {
+    "h2": "Ready to print your burger takeaway menus?",
+    "p": "Call or WhatsApp us with your dish count, preferred size and delivery postcode. We will quote you in minutes."
+  },
+  "article": {
+    "headline": "Burger Takeaway Menu Printing UK: Pricing, Sizes and Design Guide",
+    "description": "How to size and lay out a printed burger menu, with advice on photos, add-ons, combos, allergens and turnaround.",
+    "datePublished": "2026-12-29"
+  },
+  "service": {
+    "serviceType": "Burger Takeaway Menu Printing",
+    "name": "Burger Takeaway Menu Printing UK",
+    "description": "Burger takeaway menu design and printing on 130gsm gloss paper, full colour CMYK both sides. Photo-led layouts with clear add-on and combo pricing. Free design and free UK delivery. Sizes A5, A4, A4+ extended and A3."
+  },
+  "dateModified": "2026-12-29"
+}

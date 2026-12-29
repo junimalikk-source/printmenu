@@ -1,0 +1,160 @@
+{
+  "slug": "mexican-takeaway",
+  "name": "Mexican",
+  "hub": {
+    "order": 11,
+    "label": "Mexican takeaway menus",
+    "blurb": "Tacos, burritos, quesadillas, nachos, build-your-own combos. Mexican menus need a clear protein and topping grid with bold deal sections, laid out so customers can read a build-your-own order at a glance."
+  },
+  "title": "Mexican Takeaway Menu Printing UK from £200 | PrintMenu",
+  "description": "Mexican takeaway menu printing: 10,000 A4 menus for £425 with free design, build-your-own grids, bold deal panels and free UK delivery to all postcodes.",
+  "ogTitle": "Mexican Takeaway Menu Printing UK | PrintMenu",
+  "ogDescription": "10,000 A4 Mexican takeaway menus for £425, with free design, build-your-own grids and free UK delivery.",
+  "breadcrumb": "Mexican takeaway menus",
+  "h1": "Mexican takeaway menu printing",
+  "offer": "10,000 A4 Mexican menus for <strong>£425</strong>, with free design, build-your-own grids and deal panels, and free UK delivery.",
+  "whatsappText": "Hi, I'd like a quote for Mexican menu printing.",
+  "heroImage": {
+    "src": "/assets/menus/menu-trifold.webp",
+    "alt": "Full colour trifold takeaway menu we printed",
+    "w": 1200,
+    "h": 860,
+    "caption": "A recent trifold takeaway menu from our presses"
+  },
+  "usps": [
+    { "value": "3 to 5 days", "note": "Working days, once you approve the artwork" },
+    { "value": "Free design", "note": "Build-your-own steps, topping grids and deals" },
+    { "value": "Free UK delivery", "note": "Every postcode, no minimum" },
+    { "value": "130gsm gloss", "note": "Full colour on both sides" }
+  ],
+  "about": {
+    "h2": "What is Mexican takeaway menu printing?",
+    "paras": [
+      "Mexican takeaway menu printing is the design and print of menus for burrito bars, taco shops and Mexican style takeaways, where customers often choose a base, a filling and toppings before they pay. The menu has to explain that sequence quickly, then show the sides, deals and contact details.",
+      "You get free design and a printed run on 130gsm gloss, full colour on both sides. The standard minimum is 10,000 menus, priced at £200 in A5 and £425 in A4. Folded layouts are available as a quote on request."
+    ]
+  },
+  "design": {
+    "h2": "Mexican menu design done right",
+    "intro": "Most of the work is making a build-your-own order look like three easy choices rather than a long form.",
+    "items": [
+      {
+        "h3": "Numbered steps for building an order",
+        "p": "Set the order out as step one, step two and step three: burrito, bowl, tacos or salad, then filling, then toppings. Numbers give the eye a route through the page, and first-time customers can follow it without asking staff."
+      },
+      {
+        "h3": "Extras priced where they are chosen",
+        "p": "Guacamole, cheese, sour cream and double protein often cost more. Print the extra charge beside each one in the topping list, not in small print elsewhere, so the total at the till matches what the customer expected."
+      },
+      {
+        "h3": "Heat levels for every salsa",
+        "p": "Salsa names do not tell everyone how hot they are. Give each a simple chilli rating from mild upwards, with a few words on the flavour, so customers can pick with confidence and fewer orders come back as too spicy."
+      }
+    ]
+  },
+  "anatomy": {
+    "h2": "The six sections every Mexican menu needs",
+    "intro": "In the order someone decides what to have, from deal to delivery.",
+    "items": [
+      {
+        "h3": "Meal deals and combos",
+        "p": "Burrito with nachos and a drink, taco sets, meals for two and family boxes. Put these in a bold panel at the start, list exactly what is included and say which fillings cost extra, so the headline price stays honest and clear."
+      },
+      {
+        "h3": "Choose your base",
+        "p": "Burrito, burrito bowl, soft or hard shell tacos, quesadilla or salad. Show the price for each, or one price table by filling if that is how you charge in your shop. A line under each explains what it is for anyone who is new to the food."
+      },
+      {
+        "h3": "Choose your filling",
+        "p": "Chicken tinga, barbacoa beef, carnitas, carne asada, grilled vegetables and black beans, using whatever you actually serve. Line the prices up in a single column and mark the vegetarian and vegan options, including the beans, but only if they are cooked without lard or meat stock."
+      },
+      {
+        "h3": "Rice, beans, salsas and toppings",
+        "p": "Coriander lime rice, black or pinto beans, pico de gallo, salsa verde, sweetcorn, lettuce, jalapeños, sour cream, cheese and guacamole. A compact grid with clear chilli ratings and extra charges holds all of this without the need for long sentences."
+      },
+      {
+        "h3": "Nachos, sides and kids",
+        "p": "Loaded nachos, tortilla chips with dips, elote, fries, chicken wings and smaller children's meals. Give sharing items a size note so people know how many they will comfortably feed, and keep this block close to the deals for easy adding on."
+      },
+      {
+        "h3": "Desserts, drinks and contact",
+        "p": "Churros with chocolate sauce, brownies, horchata, agua fresca, Mexican lemonade and soft drinks. End with phone number, address, opening hours, delivery area, minimum order and a clear reminder asking customers to mention any food allergy before they place their order."
+      }
+    ]
+  },
+  "info": [
+    {
+      "h2": "Allergen and dietary labelling on Mexican menus",
+      "paras": [
+        "Common allergens in Mexican style food, among the 14 regulated ones, are cereals containing gluten in flour tortillas and churros, milk in cheese and sour cream, and sometimes soya, celery, mustard, sesame, eggs or peanuts in marinades, sauces and dressings. Check each product label.",
+        "Build-your-own food needs care, because the allergens change with each choice. List them by ingredient, and do not call something gluten free just because it uses a corn tortilla: confirm the tortilla itself and how it is handled. We lay out your information clearly."
+      ]
+    },
+    {
+      "h2": "Mexican menu printing across the UK",
+      "paras": [
+        "We deliver free to every UK postcode from Bradford, so burrito bars in Brighton, Cardiff, Edinburgh or Belfast get the same printed price. Ordering is remote from start to finish: send your dishes, check the proof, approve it and wait for delivery.",
+        "Mexican style menus turn up in high street burrito bars, street food stalls, delivery only kitchens and as a section within pizza or burger shops. A small leaflet in A5 can suit a stall, while a full build-your-own menu is clearer in A4."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Mexican menu printing FAQs",
+    "intro": "Answers for burrito bar and taco shop owners.",
+    "items": [
+      {
+        "q": "How much does Mexican takeaway menu printing cost in the UK?",
+        "a": "An order of 10,000 A4 Mexican menus is £425, with design and UK delivery free. A5 costs £200, A4+ extended £475 and A3 £525 for 10,000. You can order and pay online by card from the price table, or contact us."
+      },
+      {
+        "q": "What size menu suits a burrito shop?",
+        "a": "A4 printed both sides suits most build-your-own menus, with the ordering steps on one side and deals and sides on the other. A5 is fine for a short list of dishes. Ask for a folded quote if you want separate panels."
+      },
+      {
+        "q": "How often should a Mexican takeaway reprint its menus?",
+        "a": "Reprint when fillings, prices or deals change, or before you run out ahead of a leaflet drop. There is no required interval. If you like to rotate limited time offers, promote them on a poster or online so the main menu lasts longer."
+      },
+      {
+        "q": "What is the turnaround for printed Mexican menus?",
+        "a": "Turnaround is 3 to 5 working days from artwork approval to delivery. Counting design and proofing, expect 5 to 10 working days from first contact in a typical job. Sending a complete dish and price list at the start helps the design stage."
+      },
+      {
+        "q": "How should allergens be shown on a build-your-own menu?",
+        "a": "Show allergens against each base, filling, salsa and topping rather than only against finished dishes. Customers can then work out their own combination. A compact matrix or letter codes with a key does this well, using information you supply from your recipes."
+      },
+      {
+        "q": "Do I pay VAT on Mexican menu printing?",
+        "a": "No, printed Mexican menus are zero-rated for VAT under <a href=\"https://www.gov.uk/guidance/zero-rating-books-and-printed-matter-for-vat-notice-70110\" target=\"_blank\" rel=\"noopener\">HMRC's VAT Notice 701/10</a> on printed matter. The price you see is the price you pay, with no VAT added on top. Always confirm with your accountant for your specific business setup."
+      },
+      {
+        "q": "How do I lay out a build-your-own burrito menu?",
+        "a": "Split it into numbered steps: base, filling, then toppings. Keep prices attached to the step that changes them, and mark paid extras where they appear. Add two or three ready made favourites underneath for customers who do not want to build their own."
+      },
+      {
+        "q": "Can I print loyalty or meal deal offers on my menu?",
+        "a": "Yes, offers can go on the menu as a panel or back page section. State clearly what is included, any days or times that apply and when it ends. Offers with a short life are better kept off a menu meant to last."
+      }
+    ]
+  },
+  "related": {
+    "items": [
+      { "slug": "burger-takeaway", "label": "Burger takeaway menus", "text": "With meal pricing and topping choices" },
+      { "slug": "pizza-takeaway", "label": "Pizza takeaway menus", "text": "With size and topping grids and deal-led layouts" }
+    ]
+  },
+  "cta": {
+    "h2": "Ready to print your Mexican menus?",
+    "p": "Call or WhatsApp us with your dish count, preferred size and delivery postcode. We will quote you in minutes."
+  },
+  "article": {
+    "headline": "Mexican Menu Printing UK: Pricing, Sizes and Design Guide",
+    "description": "How to lay out build-your-own burrito and taco menus for print, with sizes, prices, allergen labelling and turnaround.",
+    "datePublished": "2026-12-29"
+  },
+  "service": {
+    "serviceType": "Mexican Takeaway Menu Printing",
+    "name": "Mexican Takeaway Menu Printing UK",
+    "description": "Mexican takeaway menu printing on 130gsm gloss paper, full colour CMYK both sides. Build-your-own steps, topping grids and deal panels. Free design and free UK delivery on every order. Sizes A5, A4, A4+ extended and A3."
+  },
+  "dateModified": "2026-12-29"
+}

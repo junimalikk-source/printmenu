@@ -1,7 +1,7 @@
 {
-  "name": "cheapestprint-co-uk",
+  "name": "printmenu",
   "version": "0.1.0",
-  "description": "Lead-generation website for Cheapestprint.co.uk",
+  "description": "PrintMenu.co.uk: takeaway menu printing website",
   "type": "module",
   "private": true,
   "scripts": {
@@ -12,9 +12,12 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
+    "build": "node scripts/build-cuisines.js && node scripts/build-head.js && node scripts/build-site-files.js",
+    "build:cuisines": "node scripts/build-cuisines.js",
     "build:head": "node scripts/build-head.js",
     "validate:html": "node scripts/validate-html.js",
-    "install-hooks": "git config core.hooksPath scripts/git-hooks"
+    "install-hooks": "git config core.hooksPath scripts/git-hooks",
+    "build:site-files": "node scripts/build-site-files.js"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.11.3",

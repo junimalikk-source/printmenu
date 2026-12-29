@@ -86,127 +86,6 @@ function initLightbox() {
   });
 }
 
-// 4. form — REMOVED. The previous Netlify-bound quote form silently 404'd on
-//    Cloudflare Pages (the current host). The quote section is now a static
-//    contact panel (#quote in index.html); standard orders go through Stripe
-//    Checkout (assets/checkout.js). isUKPhone + initForm both removed.
-
-// 6. boot ------------------------------------------------
-function initMenuGallery() {
-  const wrap = document.querySelector('.menu-gallery-track-wrap');
-  const track = document.querySelector('.menu-gallery-track');
-  const prev = document.querySelector('.menu-gallery-arrow--prev');
-  const next = document.querySelector('.menu-gallery-arrow--next');
-  const dots = Array.from(document.querySelectorAll('.menu-gallery-dot'));
-  const counter = document.querySelector('.menu-gallery-counter');
-  if (!wrap || !track || !prev || !next) return;
-
-  const slides = Array.from(track.children);
-  const total = slides.length;
-
-  const slideStep = () => {
-    if (slides.length < 2) return wrap.clientWidth;
-    return slides[1].getBoundingClientRect().left - slides[0].getBoundingClientRect().left;
-  };
-
-  prev.addEventListener('click', () => { stopAuto(); wrap.scrollBy({ left: -slideStep(), behavior: 'smooth' }); });
-  next.addEventListener('click', () => { stopAuto(); wrap.scrollBy({ left: slideStep(), behavior: 'smooth' }); });
-
-  dots.forEach((d, i) => d.addEventListener('click', () => {
-    stopAuto();
-    wrap.scrollTo({ left: i * slideStep(), behavior: 'smooth' });
-  }));
-
-  // Autoplay — advance every 4s, loop to start at the end
-  let autoTimer = null;
-  const tick = () => {
-    const step = slideStep();
-    const max = wrap.scrollWidth - wrap.clientWidth - 1;
-    if (wrap.scrollLeft >= max) {
-      wrap.scrollTo({ left: 0, behavior: 'smooth' });
-    } else {
-      wrap.scrollBy({ left: step, behavior: 'smooth' });
-    }
-  };
-  const startAuto = () => { if (!autoTimer) autoTimer = setInterval(tick, 4000); };
-  const stopAuto = () => { if (autoTimer) { clearInterval(autoTimer); autoTimer = null; } };
-  wrap.addEventListener('mouseenter', stopAuto);
-  wrap.addEventListener('mouseleave', startAuto);
-  wrap.addEventListener('touchstart', stopAuto, { passive: true });
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) stopAuto(); else startAuto();
-  });
-  startAuto();
-
-  const update = () => {
-    const step = slideStep();
-    const idx = Math.min(step > 0 ? Math.round(wrap.scrollLeft / step) : 0, total - 1);
-    dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
-    if (counter) counter.textContent = `${idx + 1} / ${total}`;
-    const max = wrap.scrollWidth - wrap.clientWidth - 1;
-    prev.disabled = wrap.scrollLeft <= 0;
-    next.disabled = wrap.scrollLeft >= max;
-  };
-  wrap.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  update();
-
-  // Lightbox
-  const lb = document.getElementById('menu-lb');
-  const lbImg = lb?.querySelector('.menu-lb-img');
-  const lbClose = lb?.querySelector('.menu-lb-close');
-  if (!lb || !lbImg) return;
-
-  let lastFocus = null;
-  const openLb = (src, alt) => {
-    lastFocus = document.activeElement;
-    lbImg.src = src;
-    lbImg.alt = alt || '';
-    lb.hidden = false;
-    document.body.style.overflow = 'hidden';
-    stopAuto();
-    lbClose?.focus();
-  };
-  const closeLb = () => {
-    lb.hidden = true;
-    lbImg.src = '';
-    document.body.style.overflow = '';
-    lastFocus?.focus?.();
-    startAuto();
-  };
-
-  track.addEventListener('click', (e) => {
-    const slide = e.target.closest('.menu-gallery-slide');
-    if (!slide) return;
-    const img = slide.querySelector('img');
-    if (img) openLb(img.src, img.alt);
-  });
-  lbClose?.addEventListener('click', closeLb);
-  lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
-  document.addEventListener('keydown', (e) => { if (!lb.hidden && e.key === 'Escape') closeLb(); });
-}
-
-
-function initCuisineSlider() {
-  const wrap = document.querySelector('.cuisine-slider-wrap');
-  const prev = document.querySelector('.cuisine-slider-arrow--prev');
-  const next = document.querySelector('.cuisine-slider-arrow--next');
-  if (!wrap || !prev || !next) return;
-
-  const step = () => Math.round(wrap.clientWidth * 0.8);
-  prev.addEventListener('click', () => wrap.scrollBy({ left: -step(), behavior: 'smooth' }));
-  next.addEventListener('click', () => wrap.scrollBy({ left: step(), behavior: 'smooth' }));
-
-  const update = () => {
-    const max = wrap.scrollWidth - wrap.clientWidth - 1;
-    prev.disabled = wrap.scrollLeft <= 0;
-    next.disabled = wrap.scrollLeft >= max;
-  };
-  wrap.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  update();
-}
-
 function boot() {
   // script.js is evaluated twice: once via the versioned <script> tag
   // (script.js?v=...) and once via checkout.js's `import ... from '/script.js'`
@@ -217,8 +96,6 @@ function boot() {
   window.__pmBooted = true;
   initNav();
   initLightbox();
-  initCuisineSlider();
-  initMenuGallery();
 }
 
 if (document.readyState === 'loading') {

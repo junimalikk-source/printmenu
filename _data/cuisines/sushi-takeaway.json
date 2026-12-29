@@ -1,0 +1,159 @@
+{
+  "slug": "sushi-takeaway",
+  "name": "Sushi",
+  "hub": {
+    "order": 12,
+    "label": "Sushi takeaway menus",
+    "blurb": "Nigiri, sashimi, maki, uramaki, set boxes and platters. Sushi menus need precise photography and a clean typographic system to communicate premium positioning. We typeset in English and Japanese script where required."
+  },
+  "title": "Sushi Takeaway Menu Printing UK from £200 | PrintMenu.co.uk",
+  "description": "Sushi takeaway menu printing: 10,000 A4 menus for £425 with free design, clean piece counts, Japanese script if needed and free UK delivery to you.",
+  "ogTitle": "Sushi Takeaway Menu Printing UK | PrintMenu.co.uk",
+  "ogDescription": "10,000 A4 sushi takeaway menus for £425, with free design, Japanese script if needed and free UK delivery.",
+  "breadcrumb": "Sushi takeaway menus",
+  "h1": "Sushi takeaway menu printing",
+  "offer": "10,000 A4 sushi menus for <strong>£425</strong>, with free design, clear piece counts, Japanese script where required, and free UK delivery.",
+  "whatsappText": "Hi, I'd like a quote for sushi menu printing.",
+  "heroImage": {
+    "src": "/assets/menus/menu-japanese.webp",
+    "alt": "Full colour A4 Japanese bento and sushi takeaway menu we printed",
+    "w": 1200,
+    "h": 848
+  },
+  "usps": [
+    { "value": "3 to 5 days", "note": "Working days, once you approve the artwork" },
+    { "value": "Free design", "note": "Piece counts, set boxes and Japanese script" },
+    { "value": "Free UK delivery", "note": "Every postcode, no minimum" },
+    { "value": "130gsm gloss", "note": "Full colour on both sides" }
+  ],
+  "about": {
+    "h2": "What is sushi takeaway menu printing?",
+    "paras": [
+      "Sushi takeaway menu printing is the design and production of menus for sushi bars and Japanese takeaways, listing nigiri, sashimi, rolls, boxes and platters with piece counts, prices and photographs that show what arrives. It takes your list from typed notes to a checked proof and printed copies.",
+      "Menus are printed offset litho in full colour on both sides of 130gsm gloss. A4 costs £425 for 10,000, with design and delivery included. If you want heavier 170gsm or 250gsm paper, or lamination for counter copies, we quote that on request."
+    ]
+  },
+  "design": {
+    "h2": "Sushi menu design done right",
+    "intro": "Sushi is bought with the eyes and counted by the piece, so space, accuracy and consistency matter more than decoration.",
+    "items": [
+      {
+        "h3": "Piece counts on every line",
+        "p": "A customer needs to know whether a price buys two nigiri or eight rolls. Put the count in the same position on every line, so portions can be compared quickly and nobody is surprised when the box is opened."
+      },
+      {
+        "h3": "Photographs that match the box",
+        "p": "Set boxes sell far more easily when customers can see them. Show the actual selection and number of pieces where you can. A few sharp, evenly lit images with room around them look better than a page crowded with thumbnails."
+      },
+      {
+        "h3": "Calm type and plenty of space",
+        "p": "Small rolls and similar names are easy to muddle. One clear typeface, consistent headings and generous gaps between groups help customers find salmon, tuna or vegetable options, and Japanese characters can sit alongside as a secondary line."
+      }
+    ]
+  },
+  "anatomy": {
+    "h2": "The six sections every sushi menu needs",
+    "intro": "Ready made choices first, then the individual pieces and extras.",
+    "items": [
+      {
+        "h3": "Set boxes and platters",
+        "p": "Salmon sets, mixed boxes, vegetarian sets and party platters. Lead with these because they make the choice simple for newcomers and groups. Give each a photograph or a short contents list, the total number of pieces and how many people it suits."
+      },
+      {
+        "h3": "Nigiri and sashimi",
+        "p": "Salmon, tuna, sea bass, prawn, eel and tamago. Explain the difference in one line: nigiri sits on rice, sashimi is served without it. List the number of pieces per portion and use the English fish name alongside sake, maguro or ebi."
+      },
+      {
+        "h3": "Maki and uramaki",
+        "p": "Cucumber, avocado, salmon and tuna maki, then California rolls, dragon rolls and spicy tuna uramaki. Separate the simple rolls from the larger inside-out ones, state the pieces per roll and list the fillings under any house name, so nobody has to guess."
+      },
+      {
+        "h3": "Hot dishes and bento",
+        "p": "Chicken katsu curry, gyoza, ebi tempura, yakitori, teriyaki, donburi and bento boxes. Keep hot food in its own block so that it is not lost among the cold rolls, and say what comes in each bento so customers can compare them."
+      },
+      {
+        "h3": "Sides, desserts and drinks",
+        "p": "Miso soup, edamame, seaweed salad, rice, mochi, dorayaki, green tea and soft drinks. Short names and prices are enough for most of these. Note whether soy sauce, wasabi and pickled ginger are included with the sushi or charged as extras."
+      },
+      {
+        "h3": "Allergens, storage and ordering",
+        "p": "Close with the allergen key, advice on keeping sushi chilled and when to eat it, then phone number, address, opening hours, collection and delivery details. Ask customers with allergies to speak to you before they order, not after it arrives."
+      }
+    ]
+  },
+  "info": [
+    {
+      "h2": "Allergen and dietary labelling on sushi menus",
+      "paras": [
+        "Sushi and Japanese dishes commonly involve fish, crustaceans, molluscs, soya, sesame, eggs, milk, mustard and cereals containing gluten, all among the 14 regulated allergens. Soy sauce often contains wheat, and crab sticks usually contain fish and gluten, so check labels rather than assume.",
+        "Supply the allergens for each item and we will show them with symbols or codes and a key. Mark raw fish clearly, along with vegetarian and vegan rolls. A vegetable roll with mayonnaise containing egg is not vegan, so check sauces as well as fillings."
+      ]
+    },
+    {
+      "h2": "Sushi menu printing across the UK",
+      "paras": [
+        "Sushi is now sold well beyond London, from city centre bars and delivery only kitchens to independent shops in market towns. Our presses are in Bradford, and finished menus are delivered free to every UK postcode, with no extra charge for distance.",
+        "Email your list with piece counts, prices and any photographs, or send it by WhatsApp. If you want Japanese characters, include them typed out rather than as a picture, and ask someone who reads Japanese to check them on the proof."
+      ]
+    }
+  ],
+  "faq": {
+    "h2": "Sushi menu printing FAQs",
+    "intro": "What sushi shop owners ask about printing their menus.",
+    "items": [
+      {
+        "q": "How much does it cost to print sushi takeaway menus?",
+        "a": "You pay £425 for 10,000 A4 sushi menus, and design and UK delivery are free. Other prices for 10,000 are £200 for A5, £475 for A4+ extended and £525 for A3. Heavier paper and lamination are quoted separately on request."
+      },
+      {
+        "q": "What size is best for a sushi takeaway menu?",
+        "a": "A4 is a sensible choice for a menu with sets, nigiri, rolls and hot food, because photographs need room. A5 suits a short leaflet for collection orders. If you have many set boxes to picture, consider A3 rather than shrinking the images."
+      },
+      {
+        "q": "How often should I reprint a sushi menu?",
+        "a": "Reprint as soon as fish prices, set contents or your dish range change enough to make the menu wrong. Otherwise reorder when stock runs low. Listing truly seasonal or market price items on a separate board can help the printed menu last."
+      },
+      {
+        "q": "How long does sushi menu printing take?",
+        "a": "Expect delivery 3 to 5 working days after you approve the artwork. From the first enquiry, a job typically takes 5 to 10 working days, including 1 to 2 days of design and 1 to 2 days for proof amendments."
+      },
+      {
+        "q": "Which allergens should a sushi menu list?",
+        "a": "List whichever of the 14 regulated allergens each item actually contains. In sushi that often means fish, shellfish, soya, sesame, gluten and egg. The information must be accurate, so check sauces, coatings and ready made ingredients with your own suppliers."
+      },
+      {
+        "q": "Do I pay VAT on sushi menu printing?",
+        "a": "No, printed sushi menus are zero-rated for VAT under <a href=\"https://www.gov.uk/guidance/zero-rating-books-and-printed-matter-for-vat-notice-70110\" target=\"_blank\" rel=\"noopener\">HMRC's VAT Notice 701/10</a> on printed matter. The price you see is the price you pay, with no VAT added on top. Always confirm with your accountant for your specific business setup."
+      },
+      {
+        "q": "Can you put Japanese writing on my menu?",
+        "a": "Yes, we can typeset Japanese script where required, alongside the English. Send the dish names typed in the characters you want, so nothing has to be guessed. Please have someone who reads Japanese check the proof before you approve it."
+      },
+      {
+        "q": "How do I make sushi photos look good in print?",
+        "a": "Shoot in soft daylight, keep the background plain and send the original full size files. Images copied from social media or messaging apps are often compressed and print poorly. You can also use pictures from our stock food library free of charge."
+      }
+    ]
+  },
+  "related": {
+    "items": [
+      { "slug": "thai-takeaway", "label": "Thai takeaway menus", "text": "With dish numbering and protein price columns" },
+      { "slug": "chinese-takeaway", "label": "Chinese takeaway menus", "text": "With Simplified and Traditional Chinese typesetting" }
+    ]
+  },
+  "cta": {
+    "h2": "Ready to print your sushi menus?",
+    "p": "Call or WhatsApp us with your dish count, preferred size and delivery postcode. We will quote you in minutes."
+  },
+  "article": {
+    "headline": "Sushi Menu Printing UK: Pricing, Sizes and Design Guide",
+    "description": "Printing sushi takeaway menus: sizes and prices, piece counts, set box photography, Japanese script and allergen labelling.",
+    "datePublished": "2026-12-29"
+  },
+  "service": {
+    "serviceType": "Sushi Takeaway Menu Printing",
+    "name": "Sushi Takeaway Menu Printing UK",
+    "description": "Sushi takeaway menu printing on 130gsm gloss paper, full colour CMYK both sides. Set box layouts, piece counts and Japanese script where required. Free design and free UK delivery on every order. Sizes A5, A4, A4+ extended and A3."
+  },
+  "dateModified": "2026-12-29"
+}

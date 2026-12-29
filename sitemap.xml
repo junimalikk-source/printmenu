@@ -1,53 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://printmenu.co.uk/</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
-
   <url>
     <loc>https://printmenu.co.uk/cuisine</loc>
-    <lastmod>2026-06-02</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://printmenu.co.uk/cuisine/indian-takeaway</loc>
-    <lastmod>2026-06-15</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://printmenu.co.uk/cuisine/chinese-takeaway</loc>
-    <lastmod>2026-06-15</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://printmenu.co.uk/cuisine/pizza-takeaway</loc>
-    <lastmod>2026-06-25</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
-
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/kebab-shop</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/fish-and-chips</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/halal-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/burger-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/thai-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/turkish-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/caribbean-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/mexican-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/sushi-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printmenu.co.uk/cuisine/bangladeshi-takeaway</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://printmenu.co.uk/terms</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.1</priority>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.2</priority>
   </url>
-
   <url>
     <loc>https://printmenu.co.uk/privacy</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.1</priority>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.2</priority>
   </url>
-
 </urlset>
