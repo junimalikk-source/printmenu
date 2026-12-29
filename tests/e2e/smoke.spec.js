@@ -24,23 +24,23 @@ test('all top-level sections render', async ({ page }) => {
   }
 });
 
-test('Google Font Inter is loaded', async ({ page }) => {
+test('Google Font Archivo is loaded', async ({ page }) => {
   const fontFamily = await page.evaluate(() =>
     getComputedStyle(document.body).fontFamily
   );
-  expect(fontFamily.toLowerCase()).toContain('inter');
+  expect(fontFamily.toLowerCase()).toContain('archivo');
 });
 
 test('design tokens are defined on :root', async ({ page }) => {
   const tokens = await page.evaluate(() => {
     const s = getComputedStyle(document.documentElement);
     return {
-      black: s.getPropertyValue('--c-black').trim(),
-      yellow: s.getPropertyValue('--c-yellow').trim(),
-      offWhite: s.getPropertyValue('--c-off-white').trim(),
+      ink: s.getPropertyValue('--ink').trim(),
+      cyan: s.getPropertyValue('--cyan').trim(),
+      stock: s.getPropertyValue('--stock').trim(),
     };
   });
-  expect(tokens.black).toBe('#11295A');
-  expect(tokens.yellow).toBe('#06B5E2');
-  expect(tokens.offWhite).toBe('#FAFAFA');
+  expect(tokens.ink).toBe('#11295A');
+  expect(tokens.cyan).toBe('#06B5E2');
+  expect(tokens.stock).toBe('#F1F4F8');
 });

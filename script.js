@@ -5,8 +5,6 @@
 //   2. pricing helper (selectionsFromCell — used by assets/checkout.js)
 //   3. lightbox
 //   4. form — REMOVED (see comment below)
-//   5. gallery effects (marquee loop + 3D mouse-tilt)
-//   5b. sale countdown
 //   6. boot
 // =========================================================
 
@@ -93,60 +91,7 @@ function initLightbox() {
 //    contact panel (#quote in index.html); standard orders go through Stripe
 //    Checkout (assets/checkout.js). isUKPhone + initForm both removed.
 
-// 5. gallery effects ----------------------------------------
-function initGalleryEffects() {
-  const track = document.querySelector('#gallery .gallery-track');
-  if (!track) return;
-
-  // Stop the marquee animation for reduced-motion users and automated browsers
-  // (the moving target makes click actionability flaky in Playwright).
-  const reduce =
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
-    navigator.webdriver === true;
-
-  if (!reduce) {
-    // Clone the originals once so the marquee can loop seamlessly.
-    // animation translateX(-50%) returns the track to its start position.
-    const originals = Array.from(track.children);
-    originals.forEach((item) => {
-      const clone = item.cloneNode(true);
-      clone.setAttribute('data-clone', 'true');
-      clone.setAttribute('aria-hidden', 'true');
-      clone.setAttribute('tabindex', '-1');
-      track.appendChild(clone);
-    });
-  } else {
-    track.style.animation = 'none';
-  }
-
-  // 3D mouse-follow tilt — desktop with a fine pointer only
-  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-
-  const allItems = Array.from(track.querySelectorAll('.gallery-item'));
-  allItems.forEach((item) => {
-    let raf = null;
-    item.addEventListener('mouseenter', () => item.classList.add('is-tilting'));
-    item.addEventListener('mousemove', (e) => {
-      const rect = item.getBoundingClientRect();
-      const dx = (e.clientX - rect.left - rect.width / 2) / (rect.width / 2);
-      const dy = (e.clientY - rect.top - rect.height / 2) / (rect.height / 2);
-      if (raf) cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => {
-        item.style.setProperty('--ty', (dx * 9).toFixed(2) + 'deg');
-        item.style.setProperty('--tx', (-dy * 9).toFixed(2) + 'deg');
-      });
-    });
-    item.addEventListener('mouseleave', () => {
-      item.classList.remove('is-tilting');
-      item.style.setProperty('--tx', '0deg');
-      item.style.setProperty('--ty', '0deg');
-    });
-  });
-}
-
 // 6. boot ------------------------------------------------
-// NOTE: the sale countdown lives inline in index.html so it can never be
-// served from a stale cached copy of this file.
 function initMenuGallery() {
   const wrap = document.querySelector('.menu-gallery-track-wrap');
   const track = document.querySelector('.menu-gallery-track');
@@ -272,7 +217,6 @@ function boot() {
   window.__pmBooted = true;
   initNav();
   initLightbox();
-  initGalleryEffects();
   initCuisineSlider();
   initMenuGallery();
 }

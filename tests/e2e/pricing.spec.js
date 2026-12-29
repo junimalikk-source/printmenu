@@ -26,9 +26,9 @@ test.describe('pricing table', () => {
     await expect(cell.locator('.pt-now')).toContainText('£425');
   });
 
-  test('A3 / 100K cell shows £3000', async ({ page }) => {
+  test('A3 / 100K cell shows £3,000', async ({ page }) => {
     const cell = page.locator('#pricing .pt-cell[data-size="A3"][data-qty="100K"]');
-    await expect(cell.locator('.pt-now')).toContainText('£3000');
+    await expect(cell.locator('.pt-now')).toContainText('£3,000');
   });
 
   test('on mobile the table reflows to stacked cards', async ({ page, viewport }) => {
@@ -40,6 +40,11 @@ test.describe('pricing table', () => {
     // In the stacked layout, the row should display as block, not a 5-column grid.
     const display = await a4row.evaluate(el => getComputedStyle(el).display);
     expect(display).toBe('block');
+  });
+
+  test('no stale sale pricing is shown', async ({ page }) => {
+    await expect(page.locator('#pricing .pt-was')).toHaveCount(0);
+    await expect(page.locator('.sale-banner')).toHaveCount(0);
   });
 
   // Note: click-behavior tests (cell → form prefill) used to live here.

@@ -9,7 +9,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
 
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -176,30 +176,33 @@
   <a class="skip-link" href="#cuisine-hero">Skip to content</a>
 
   <!-- site-header:start -->
+  <div class="press-bar" aria-hidden="true"></div>
   <header id="top-nav" class="top-nav">
     <div class="container nav-row">
-      <a href="https://printmenu.co.uk/" class="nav-logo" aria-label="PrintMenu.co.uk home">
+      <a href="/" class="nav-logo" aria-label="PrintMenu.co.uk home">
         <img src="/assets/logos/printmenu-logo.png" alt="PrintMenu.co.uk" class="nav-logo-img" width="380" height="118">
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a href="https://printmenu.co.uk/#pricing">Pricing</a>
-        <a href="https://printmenu.co.uk/#how-it-works">How it works</a>
+        <a href="/#pricing">Prices</a>
+        <a href="/#gallery">Our work</a>
+        <a href="/#how-it-works">How it works</a>
         <div class="nav-dropdown">
-          <a href="https://printmenu.co.uk/cuisine" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Cuisines
+          <a href="/cuisine" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Cuisines
             <svg class="nav-dropdown-caret" width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
           <div class="nav-dropdown-menu" role="menu">
-            <a href="https://printmenu.co.uk/cuisine/indian-takeaway" role="menuitem">Indian takeaway menus</a>
-            <a href="https://printmenu.co.uk/cuisine/chinese-takeaway" role="menuitem">Chinese takeaway menus</a>
-            <a href="https://printmenu.co.uk/cuisine" role="menuitem">All cuisines</a>
+            <a href="/cuisine/indian-takeaway" role="menuitem">Indian takeaway menus</a>
+            <a href="/cuisine/chinese-takeaway" role="menuitem">Chinese takeaway menus</a>
+            <a href="/cuisine/pizza-takeaway" role="menuitem">Pizza takeaway menus</a>
+            <a href="/cuisine" role="menuitem">All cuisines</a>
           </div>
         </div>
-        <a href="https://printmenu.co.uk/#faq">FAQ</a>
-        <a href="https://printmenu.co.uk/#quote">Contact</a>
+        <a href="/#faq">Questions</a>
+        <a href="/#quote">Contact</a>
       </nav>
 
-      <a href="tel:+447488279811" class="btn btn-primary nav-call">Call 07488 279811</a>
+      <a href="tel:+447488279811" class="btn btn-outline nav-call">Call 07488 279811</a>
 
       <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-overlay">
         <span></span><span></span><span></span>
@@ -207,17 +210,19 @@
     </div>
   </header>
 
-  <!-- Mobile nav overlay — kept OUTSIDE <header> so `body.nav-open .top-nav { display:none }`
+  <!-- Mobile nav overlay: kept OUTSIDE <header> so `body.nav-open .top-nav { display:none }`
        can hide the bar without also hiding this overlay (it is the menu itself). -->
   <div id="nav-overlay" class="nav-overlay" hidden>
     <button type="button" class="nav-overlay-close" aria-label="Close menu">&times;</button>
-    <a href="https://printmenu.co.uk/#pricing">Pricing</a>
-    <a href="https://printmenu.co.uk/#how-it-works">How it works</a>
-    <a href="https://printmenu.co.uk/cuisine">Cuisines</a>
-    <a href="https://printmenu.co.uk/cuisine/indian-takeaway" class="nav-overlay-sub">Indian takeaway menus</a>
-    <a href="https://printmenu.co.uk/cuisine/chinese-takeaway" class="nav-overlay-sub">Chinese takeaway menus</a>
-    <a href="https://printmenu.co.uk/#faq">FAQ</a>
-    <a href="https://printmenu.co.uk/#quote">Contact</a>
+    <a href="/#pricing">Prices</a>
+    <a href="/#gallery">Our work</a>
+    <a href="/#how-it-works">How it works</a>
+    <a href="/cuisine">Cuisines</a>
+    <a href="/cuisine/indian-takeaway" class="nav-overlay-sub">Indian takeaway menus</a>
+    <a href="/cuisine/chinese-takeaway" class="nav-overlay-sub">Chinese takeaway menus</a>
+    <a href="/cuisine/pizza-takeaway" class="nav-overlay-sub">Pizza takeaway menus</a>
+    <a href="/#faq">Questions</a>
+    <a href="/#quote">Contact</a>
     <a href="tel:+447488279811" class="btn btn-primary">Call 07488 279811</a>
   </div>
   <!-- site-header:end -->
@@ -409,86 +414,66 @@
     <section id="pricing" class="pricing">
       <div class="container">
         <div class="section-header">
-          <h2>Takeaway Menu Printing Prices, No Hidden Fees.</h2>
-          <p class="includes-banner">
-            <span class="includes-tick">✓</span> <strong>Free menu design</strong>
-            <span class="includes-sep">·</span>
-            <span class="includes-tick">✓</span> <strong>Free UK delivery</strong>
-            <span class="includes-sep">·</span> Included with every order
-          </p>
+          <h2>Takeaway menu printing prices</h2>
+          <p>Every price includes menu design, full-colour print on both sides of 130gsm gloss, and delivery to any UK address. The price you see is the price you pay.</p>
         </div>
 
-        <p class="pt-spec-note">All prices below are for <strong>130gsm Gloss, full-colour</strong>, both sides.</p>
-
-        <div class="pt-how-strip">
-          <div class="pt-how-option">
-            <span class="pt-how-icon">🛒</span>
-            <div class="pt-how-text">
-              <strong>Pay online by card</strong>
-              <span>Click any price in the table below to checkout instantly</span>
-            </div>
-          </div>
-          <div class="pt-how-or">or</div>
-          <div class="pt-how-option">
-            <span class="pt-how-icon">💬</span>
-            <div class="pt-how-text">
-              <strong>Or contact us</strong>
-              <span>For custom quantities, sizes or any questions</span>
-            </div>
-          </div>
-        </div>
+        <p class="pt-order-note">Choose a price to order and pay by card online.</p>
 
         <div class="pt-wrap" role="region" aria-label="Pricing matrix">
           <div class="pt-head">
-            <div class="pt-col-blank" aria-hidden="true"></div>
-            <div class="pt-col" data-qty="10K"><span class="pt-qty">10K</span></div>
-            <div class="pt-col" data-qty="20K"><span class="pt-qty">20K</span></div>
-            <div class="pt-col pt-best" data-qty="40K"><span class="pt-qty">40K</span><span class="pt-badge">Best Value</span></div>
-            <div class="pt-col" data-qty="100K"><span class="pt-qty">100K</span><span class="pt-badge pt-badge-alt">Bulk Savings</span></div>
+            <div class="pt-col-blank">Size</div>
+            <div class="pt-col" data-qty="10K"><span class="pt-qty">10,000</span></div>
+            <div class="pt-col" data-qty="20K"><span class="pt-qty">20,000</span></div>
+            <div class="pt-col pt-best" data-qty="40K"><span class="pt-qty">40,000</span><span class="pt-badge">Best value</span></div>
+            <div class="pt-col" data-qty="100K"><span class="pt-qty">100,000</span><span class="pt-badge pt-badge-alt">Bulk savings</span></div>
           </div>
 
           <div class="pt-row" data-size="A5">
             <div class="pt-size"><strong>A5</strong><small>148 × 210 mm</small></div>
-            <div class="pt-cell" data-size="A5" data-qty="10K" data-price="200"><span class="pt-was">£240</span><span class="pt-now">£200</span></div>
-            <div class="pt-cell" data-size="A5" data-qty="20K" data-price="300"><span class="pt-was">£360</span><span class="pt-now">£300</span></div>
-            <div class="pt-cell pt-best" data-size="A5" data-qty="40K" data-price="450"><span class="pt-was">£540</span><span class="pt-now">£450</span></div>
-            <div class="pt-cell" data-size="A5" data-qty="100K" data-price="900"><span class="pt-was">£1080</span><span class="pt-now">£900</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A5" data-qty="10K" data-qty-label="10,000" data-price="200" aria-label="Order 10,000 A5 menus for £200"><span class="pt-now">£200</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A5" data-qty="20K" data-qty-label="20,000" data-price="300" aria-label="Order 20,000 A5 menus for £300"><span class="pt-now">£300</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell pt-best" data-size="A5" data-qty="40K" data-qty-label="40,000" data-price="450" aria-label="Order 40,000 A5 menus for £450"><span class="pt-now">£450</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A5" data-qty="100K" data-qty-label="100,000" data-price="900" aria-label="Order 100,000 A5 menus for £900"><span class="pt-now">£900</span><span class="pt-go" aria-hidden="true">Order</span></div>
           </div>
 
           <div class="pt-row pt-popular" data-size="A4">
-            <div class="pt-size"><strong>A4</strong><span class="pt-tag">Most Popular</span></div>
-            <div class="pt-cell" data-size="A4" data-qty="10K" data-price="425"><span class="pt-was">£510</span><span class="pt-now">£425</span></div>
-            <div class="pt-cell" data-size="A4" data-qty="20K" data-price="550"><span class="pt-was">£660</span><span class="pt-now">£550</span></div>
-            <div class="pt-cell pt-best" data-size="A4" data-qty="40K" data-price="900"><span class="pt-was">£1080</span><span class="pt-now">£900</span></div>
-            <div class="pt-cell" data-size="A4" data-qty="100K" data-price="1600"><span class="pt-was">£1920</span><span class="pt-now">£1600</span></div>
+            <div class="pt-size"><strong>A4</strong><small>210 × 297 mm</small><span class="pt-tag">Most popular</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A4" data-qty="10K" data-qty-label="10,000" data-price="425" aria-label="Order 10,000 A4 menus for £425"><span class="pt-now">£425</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A4" data-qty="20K" data-qty-label="20,000" data-price="550" aria-label="Order 20,000 A4 menus for £550"><span class="pt-now">£550</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell pt-best" data-size="A4" data-qty="40K" data-qty-label="40,000" data-price="900" aria-label="Order 40,000 A4 menus for £900"><span class="pt-now">£900</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A4" data-qty="100K" data-qty-label="100,000" data-price="1600" aria-label="Order 100,000 A4 menus for £1,600"><span class="pt-now">£1,600</span><span class="pt-go" aria-hidden="true">Order</span></div>
           </div>
 
           <div class="pt-row" data-size="A4+">
-            <div class="pt-size"><strong>A4+</strong><small>Extended</small></div>
-            <div class="pt-cell" data-size="A4+" data-qty="10K" data-price="475"><span class="pt-was">£570</span><span class="pt-now">£475</span></div>
-            <div class="pt-cell" data-size="A4+" data-qty="20K" data-price="750"><span class="pt-was">£900</span><span class="pt-now">£750</span></div>
-            <div class="pt-cell pt-best" data-size="A4+" data-qty="40K" data-price="1250"><span class="pt-was">£1500</span><span class="pt-now">£1250</span></div>
-            <div class="pt-cell" data-size="A4+" data-qty="100K" data-price="2300"><span class="pt-was">£2760</span><span class="pt-now">£2300</span></div>
+            <div class="pt-size"><strong>A4+</strong><small>Extended A4</small></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A4+" data-qty="10K" data-qty-label="10,000" data-price="475" aria-label="Order 10,000 A4+ menus for £475"><span class="pt-now">£475</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A4+" data-qty="20K" data-qty-label="20,000" data-price="750" aria-label="Order 20,000 A4+ menus for £750"><span class="pt-now">£750</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell pt-best" data-size="A4+" data-qty="40K" data-qty-label="40,000" data-price="1250" aria-label="Order 40,000 A4+ menus for £1,250"><span class="pt-now">£1,250</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A4+" data-qty="100K" data-qty-label="100,000" data-price="2300" aria-label="Order 100,000 A4+ menus for £2,300"><span class="pt-now">£2,300</span><span class="pt-go" aria-hidden="true">Order</span></div>
           </div>
 
           <div class="pt-row" data-size="A3">
-            <div class="pt-size"><strong>A3</strong><small>420 × 297 mm</small></div>
-            <div class="pt-cell" data-size="A3" data-qty="10K" data-price="525"><span class="pt-was">£630</span><span class="pt-now">£525</span></div>
-            <div class="pt-cell" data-size="A3" data-qty="20K" data-price="850"><span class="pt-was">£1020</span><span class="pt-now">£850</span></div>
-            <div class="pt-cell pt-best" data-size="A3" data-qty="40K" data-price="1500"><span class="pt-was">£1800</span><span class="pt-now">£1500</span></div>
-            <div class="pt-cell" data-size="A3" data-qty="100K" data-price="3000"><span class="pt-was">£3600</span><span class="pt-now">£3000</span></div>
+            <div class="pt-size"><strong>A3</strong><small>297 × 420 mm</small></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A3" data-qty="10K" data-qty-label="10,000" data-price="525" aria-label="Order 10,000 A3 menus for £525"><span class="pt-now">£525</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A3" data-qty="20K" data-qty-label="20,000" data-price="850" aria-label="Order 20,000 A3 menus for £850"><span class="pt-now">£850</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell pt-best" data-size="A3" data-qty="40K" data-qty-label="40,000" data-price="1500" aria-label="Order 40,000 A3 menus for £1,500"><span class="pt-now">£1,500</span><span class="pt-go" aria-hidden="true">Order</span></div>
+            <div role="button" tabindex="0" class="pt-cell" data-size="A3" data-qty="100K" data-qty-label="100,000" data-price="3000" aria-label="Order 100,000 A3 menus for £3,000"><span class="pt-now">£3,000</span><span class="pt-go" aria-hidden="true">Order</span></div>
           </div>
+
         </div>
 
         <div class="pt-custom-quote">
-          <p class="pt-custom-quote-heading">Need a custom quote?</p>
-          <p class="pt-custom-quote-sub">Different quantity, size, or finish? Get in touch and we'll quote within minutes.</p>
+          <div class="pt-custom-quote-text">
+            <p class="pt-custom-quote-heading">Need a different size, quantity or finish?</p>
+            <p class="pt-custom-quote-sub">Call, WhatsApp or email and we'll quote within minutes.</p>
+          </div>
           <div class="pt-custom-quote-actions">
-            <a href="tel:+447488279811" class="btn btn-primary">Call 07488 279811</a>
-            <a href="mailto:hello@printmenu.co.uk" class="btn btn-secondary">Email hello@printmenu.co.uk</a>
+            <a href="tel:+447488279811" class="btn btn-outline">Call 07488 279811</a>
             <a href="https://wa.me/447488279811" class="btn btn-whatsapp" target="_blank" rel="noopener">
-              <img src="/assets/icons/whatsapp.svg" alt="" class="btn-icon"> WhatsApp us
+              <img src="/assets/icons/whatsapp-green.svg" alt="" class="btn-icon" width="20" height="20"> WhatsApp us
             </a>
+            <a href="mailto:hello@printmenu.co.uk" class="btn btn-outline">Email us</a>
           </div>
         </div>
       </div>
@@ -593,18 +578,18 @@
   <!-- site-footer:start -->
   <footer id="site-footer" class="site-footer">
     <div class="container site-footer-grid">
-      <div>
+      <div class="footer-brand">
         <div class="footer-logo">Print<span>Menu</span>.co.uk</div>
-        <p class="footer-tag">Based in Bradford, UK · Printing nationwide</p>
+        <p class="footer-tag">Based in Bradford, UK. Printing takeaway menus nationwide since 2005.</p>
+        <address class="footer-address">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=2%20Bolling%20Road%2C%20Bradford%20BD4%207BA" target="_blank" rel="noopener">2 Bolling Road, Bradford BD4 7BA</a>
+        </address>
         <div class="footer-map">
           <iframe
             title="Map showing PrintMenu's location at 2 Bolling Road, Bradford BD4 7BA"
             src="https://maps.google.com/maps?q=2%20Bolling%20Road%2C%20Bradford%2C%20BD4%207BA&amp;z=15&amp;output=embed"
             loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
-        <address class="footer-address">
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=2%20Bolling%20Road%2C%20Bradford%20BD4%207BA" target="_blank" rel="noopener">2 Bolling Road, Bradford BD4 7BA</a>
-        </address>
       </div>
       <div>
         <h3>Contact</h3>
@@ -612,32 +597,34 @@
           <li><a href="tel:+447488279811">07488 279811</a></li>
           <li><a href="https://wa.me/447488279811" target="_blank" rel="noopener">WhatsApp us</a></li>
           <li><a href="mailto:hello@printmenu.co.uk">hello@printmenu.co.uk</a></li>
+          <li>Monday to Saturday, 9am to 6pm</li>
         </ul>
       </div>
       <div>
-        <h3>Cuisines</h3>
+        <h3>Menu printing</h3>
         <ul>
+          <li><a href="/#pricing">Prices</a></li>
           <li><a href="/cuisine/indian-takeaway">Indian takeaway menus</a></li>
           <li><a href="/cuisine/chinese-takeaway">Chinese takeaway menus</a></li>
-          <li>Pizza takeaway menus</li>
-          <li>Kebab shop menus</li>
+          <li><a href="/cuisine/pizza-takeaway">Pizza takeaway menus</a></li>
+          <li><a href="/cuisine">All cuisines</a></li>
         </ul>
       </div>
       <div>
         <h3>Legal</h3>
         <ul>
-          <li><a href="https://printmenu.co.uk/privacy">Privacy Policy</a></li>
-          <li><a href="https://printmenu.co.uk/terms">Terms &amp; Conditions</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms &amp; Conditions</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="container">© 2026 PrintMenu.co.uk · All rights reserved</div>
+      <div class="container">© 2026 PrintMenu.co.uk. All rights reserved.</div>
     </div>
   </footer>
 
   <a href="https://wa.me/447488279811" class="wa-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
-    <img src="/assets/icons/whatsapp.svg" alt="" class="wa-float-icon">
+    <img src="/assets/icons/whatsapp-white.svg" alt="" class="wa-float-icon" width="28" height="28">
   </a>
   <!-- site-footer:end -->
 

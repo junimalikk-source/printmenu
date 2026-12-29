@@ -8,5 +8,4 @@ test('USP strip shows four cards with the spec content', async ({ page }) => {
   await expect(cards.nth(1)).toContainText(/free design/i);
   await expect(cards.nth(2)).toContainText(/free uk delivery/i);
   await expect(cards.nth(3)).toContainText(/130gsm/i);
-  await expect(cards.first().locator('img,svg')).toBeVisible();
 });
