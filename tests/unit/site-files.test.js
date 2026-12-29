@@ -55,6 +55,17 @@ describe('generated site files (run `npm run build` if these fail)', () => {
     }
   });
 
+  it('no page loads a tracking tag itself: they all go through the consent script', () => {
+    const pages = ['index.html', 'cuisine.html', 'terms.html', 'privacy.html', '404.html', 'order-success.html',
+      ...cuisines.map(c => `cuisine/${c.slug}.html`)];
+    for (const f of pages) {
+      const html = readFileSync(f, 'utf8');
+      expect(html, f).toContain('<script src="/consent.js"></script>');
+      expect(html, f).not.toMatch(/googletagmanager\.com|clarity\.ms|google-analytics\.com/);
+      expect(html, f).not.toMatch(/<iframe[^>]*\ssrc=/);
+    }
+  });
+
   it('committed pages match a fresh build', () => {
     const files = ['index.html', 'cuisine.html', '404.html', 'privacy.html', 'terms.html', 'order-success.html',
       'sitemap.xml', 'llms.txt', '_partials/cuisine-list.html', ...cuisines.map(c => `cuisine/${c.slug}.html`)];

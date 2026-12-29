@@ -14,32 +14,8 @@
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-5SCSDGPM');</script>
-  <!-- End Google Tag Manager -->
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DXKTC9TSC8"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-DXKTC9TSC8');
-    gtag('config', 'AW-18174031781'); // Google Ads
-  </script>
-
-  <!-- Microsoft Clarity -->
-  <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "wwimk3ykzz");
-  </script>
+  <!-- Cookie consent. Loads the Google and Microsoft tags only after the visitor accepts. -->
+  <script src="/consent.js"></script>
   <!-- head-shared:end -->
   <title>Takeaway Menu Printing UK from £200 | Free Design | PrintMenu</title>
   <meta name="description" content="UK takeaway menu printing from £200. 10,000 full-colour A4 menus £425 with free design and free UK delivery. 3 to 5 day turnaround. Order online today.">
@@ -261,10 +237,7 @@
 </head>
 <body>
   <!-- body-start:start -->
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SCSDGPM"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
+  <!-- Tracking tags load from /consent.js, and only after the visitor accepts cookies. -->
   <!-- body-start:end -->
   <a class="skip-link" href="#hero">Skip to content</a>
 
@@ -720,7 +693,7 @@
       <div class="footer-map">
         <iframe
           title="Map showing PrintMenu's location at 2 Bolling Road, Bradford BD4 7BA"
-          src="https://maps.google.com/maps?q=2%20Bolling%20Road%2C%20Bradford%2C%20BD4%207BA&amp;z=15&amp;output=embed"
+          data-consent-src="https://maps.google.com/maps?q=2%20Bolling%20Road%2C%20Bradford%2C%20BD4%207BA&amp;z=15&amp;output=embed"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
@@ -751,6 +724,7 @@
       <ul>
         <li><a href="/privacy">Privacy Policy</a></li>
         <li><a href="/terms">Terms &amp; Conditions</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
       </ul>
     </div>
   </div>
