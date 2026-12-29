@@ -602,6 +602,8 @@ body.nav-open .wa-float { display: none; }
    ------------------------------------------------------------ */
 .cookie-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 150; background: var(--paper); border-top: 3px solid var(--ink); box-shadow: 0 -8px 24px rgba(17,41,90,.12); }
 .cookie-bar:focus { outline: none; }
+.has-cookie-bar body { padding-bottom: var(--cookie-bar-h, 0px); }
+.has-cookie-bar .wa-float { bottom: calc(var(--cookie-bar-h, 0px) + 20px); }
 .cookie-bar-inner { max-width: var(--maxw); margin: 0 auto; padding: var(--space-4) var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-6); }
 .cookie-bar-text { margin: 0; font-size: 16px; line-height: 1.45; max-width: 62ch; }
 .cookie-bar-text a { color: var(--cyan-ink); font-weight: 600; }
