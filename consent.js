@@ -221,7 +221,7 @@
   if (choice === 'accepted') loadTrackers();
 
   whenReady(function () {
-    if (!choice) showBar(false);
+    if (!readChoice()) showBar(false);
     document.addEventListener('click', function (event) {
       var opener = event.target.closest('[data-cookie-settings]');
       if (!opener) return;
