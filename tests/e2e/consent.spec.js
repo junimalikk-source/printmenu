@@ -66,11 +66,16 @@ test('accepting loads the tags and the map, and is remembered on the next page',
 // For the tests about changing your mind, the tags have to actually run. This
 // swaps Google's and Microsoft's scripts for a stand-in that behaves the way
 // the real analytics tag does when a page closes: it sends one last request,
-// unless it has been told to stop first.
+// unless it has been told to stop first. A request made as a page closes does
+// not always reach the test, so the stand-in also leaves a note in the tab's
+// own storage, which survives the reload and can always be read.
 async function runStandInTrackers(page) {
   const seen = [];
-  const standIn = `window.addEventListener('pagehide', function () {
-    if (!window['ga-disable-G-DXKTC9TSC8']) navigator.sendBeacon('https://www.google-analytics.com/g/collect?stand-in=1');
+  const standIn = `window.standInRunning = true;
+  window.addEventListener('pagehide', function () {
+    if (window['ga-disable-G-DXKTC9TSC8']) return;
+    sessionStorage.setItem('standInSent', '1');
+    navigator.sendBeacon('https://www.google-analytics.com/g/collect?stand-in=1');
   });`;
   await page.route(TRACKERS, route => {
     const url = route.request().url();
@@ -83,14 +88,14 @@ async function runStandInTrackers(page) {
   return seen;
 }
 
-test('the stand-in tag does send a last request when a page closes normally', async ({ page, browserName }) => {
-  test.skip(browserName !== 'chromium', 'closing-page requests are only observable in Chromium');
+test('the stand-in tag does send a last request when a page closes normally', async ({ page }) => {
   const seen = await runStandInTrackers(page);
   await page.goto('/');
   await bar(page).getByRole('button', { name: 'Accept' }).click();
   await expect.poll(() => seen.some(u => u.includes('gtag/js'))).toBe(true);
+  await page.waitForFunction(() => window.standInRunning === true);
   await page.goto('/cuisine');
-  await expect.poll(() => seen.some(u => u.includes('stand-in=1'))).toBe(true);
+  expect(await page.evaluate(() => sessionStorage.getItem('standInSent'))).toBe('1');
 });
 
 test('Cookie settings in the footer lets a visitor change their mind', async ({ page }) => {
@@ -98,6 +103,7 @@ test('Cookie settings in the footer lets a visitor change their mind', async ({ 
   await page.goto('/');
   await bar(page).getByRole('button', { name: 'Accept' }).click();
   await expect.poll(() => seen.some(u => u.includes('gtag/js'))).toBe(true);
+  await page.waitForFunction(() => window.standInRunning === true);
 
   await page.getByRole('button', { name: 'Cookie settings' }).click();
   await expect(bar(page)).toBeVisible();
@@ -113,6 +119,7 @@ test('Cookie settings in the footer lets a visitor change their mind', async ({ 
   await page.waitForLoadState('networkidle');
   await expect(bar(page)).toHaveCount(0);
   expect(seen).toEqual([]);
+  expect(await page.evaluate(() => sessionStorage.getItem('standInSent'))).toBeNull();
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('pm_cookie_choice')).choice);
   expect(saved).toBe('rejected');
 });
@@ -127,6 +134,7 @@ test('rejecting in one tab stops tracking in another tab that is still open', as
   await bar(first).getByRole('button', { name: 'Accept' }).click();
   await second.goto('/cuisine');
   await expect.poll(() => seenSecond.some(u => u.includes('gtag/js'))).toBe(true);
+  await second.waitForFunction(() => window.standInRunning === true);
   await second.evaluate(() => { window.beforeReload = true; });
 
   seenSecond.length = 0;
@@ -137,6 +145,7 @@ test('rejecting in one tab stops tracking in another tab that is still open', as
   await expect.poll(() => second.evaluate(() => window.beforeReload === undefined)).toBe(true);
   await second.waitForLoadState('networkidle');
   expect(seenSecond).toEqual([]);
+  expect(await second.evaluate(() => sessionStorage.getItem('standInSent'))).toBeNull();
 });
 
 test('accepting in one tab clears the banner in another', async ({ context }) => {
